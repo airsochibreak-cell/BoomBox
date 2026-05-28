@@ -1,0 +1,6 @@
+{
+  "name": "Boombox Breakdance Studio",
+  "description": "Студия брейк-данса Бумбокс: аккаунты учеников, календарь тренировок, рейтинги, обучалки Power Move, музыка и видео",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
